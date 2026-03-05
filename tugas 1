@@ -1,0 +1,7 @@
+print("Hello There! I'm a simple chatbot. Let's get to know each other.")
+
+user_name = input("What is your name? : lia ")
+user_age = input("How old are you? : 18 ")
+user_food = input("What is your favorite food? : meatballs ")
+
+greeting = input(" awesome! so, your name is lia, you are 18 years old, and you love to eat meatballs Nice to meet you.")
